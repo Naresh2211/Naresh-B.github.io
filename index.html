@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="sample.css">
+<script src="https://kit.fontawesome.com/2085a6dcf9.js" crossorigin="anonymous"></script></head>
+<body>
+
+
+
+<!-- --------- Home ----------- -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img class="logo" src="logo.png" alt="Logo">
+                <ul id="sidemenu">
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p class="rainbow-text">Fullstack Developer</p>
+                <h1>Hi, I'm <span>Naresh</span> <br> from India</h1>
+            </div>
+        </div>
+    </div>
+
+<!-- --------- about ----------- -->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img  src="updatedpic.png">
+            </div>
+            <div class="about-col-2">
+             <h1 class="sub-title">About Me</h1>
+             <p class="context">BCA graduate aspiring to start a career in the IT industry, with a strong passion for technology and a quick-learning mindset. Known for problem-solving ability, patience, and eagerness to continuously learn and adapt to new tools, technologies, and work environments.</p>
+            
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>Frontend</span><br> HTML, CSS, JS</li>
+                    <li><span>Framework</span><br> React JS</li>
+                    <li><span>Backend</span><br> JAVA, Python</li>
+                </ul>
+            </div>
+            <div class="tab-contents" id="education">
+                <ul>
+                    <li><span>Bachelor Of Computer Application(BCA)</span><br> Prince Shri Venkateshwara Arts and Science College</li>
+                    <li><span>JAVA FullStack Developer Course</span><br> Besant Technologies</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ------- Services -------- -->
+
+<div id="projects">
+    <div class="container">
+             <h1 class="sub-title">Projects</h1>
+             <div class="project-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Event Management System</h2>
+                    <p>Developed a MySQL-based Event Management System with relational tables for events, venues, attendees, and registrations.
+                       <br><br>Implemented 10+ stored procedures using SQL joins to manage registrations, tracking, and event reports.
+                       <br><br>Tools & Technologies Used: MySQL,SQL
+                       </p>
+                    <a href="#"> Learn more</a>
+                </div>
+                
+                <div>
+                    <i class="fa-solid fa-circle-user"></i>
+                    <h2>Job Portal Application</h2>
+                    <p>Built a responsive job portal using React JS that enables users to browse, search, and filter job listings with detailed job views. <br><br>Implemented component-based architecture and routing for smooth navigation and an intuitive user experience.
+                    <br><br>Tools & Technologies: React JS, JavaScript (ES6), HTML5, CSS3, React Router, VS Code</p>
+                    <a href="#"> Learn more</a>
+                </div>
+            </div>
+    </div>
+</div>
+
+
+<div id="work">
+    <div class="container">
+        <h1 class="sub-title ">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="usericon.png">
+                <div class="layer">
+                    <h3>CS - Internet Associate | Sutherland Global Services</h3>
+                    <h4> <span class="duration-text">Duration:</span> 2 Years</h4>
+                    <br>
+                    <p>
+                        Provided end-to-end technical and customer support for Amazon devices including Kindle, Fire TV, and Tablets, along with digital services such as Prime Video, software applications, and retail orders. 
+                        <br><br>Developed strong problem-solving skills by troubleshooting complex device and software issues, while consistently demonstrating patience and empathy in high-volume customer interactions. 
+                        <br><br>Served as Team Support for the final 4 months, assisting peers and supporting smooth daily operations.
+                    </p>
+                    <a href="#"><i class="fa-brands fa-stack-overflow"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ------- Contact -------- -->
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="content-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-regular fa-paper-plane"></i> nareshbaskar2211@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 7871041198</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-github"></i></a>
+                </div>
+                <a href="Naresh.B resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="content-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your E-mail" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Naresh.</p>
+    </div>
+</div>
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents")
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyqfLl9htqTtWMCsNlZZynVsQXLqwox76zWFoWVi2ZroYNwwWMLdih229Rh8En-IT5o/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {msg.innerHTML = "Message sent successfully" 
+       setTimeout(function(){
+        msg.innerHTML = ""
+       },5000)
+       form.reset() 
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
